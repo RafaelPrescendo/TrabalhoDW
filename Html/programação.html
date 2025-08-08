@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programação do Evento</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+    <header style="background-color: #37637d;" class="container-fluid">
+        <nav class="row navbar" style="background-color: #37637d;">
+            <form class="form-inline col-sm-6 col-md-8 col-lg-9">
+                <input class="form-control mr-sm-2 col-8 mr-1 col-sm-6 col-md-6 col-lg-4 col-xl-4" type="search"
+                    placeholder="Pesquisar" aria-label="Pesquisar">
+                <button class="btn btn-outline-danger my-2 my-sm-0 col-3 col-sm-5 col-md-3 col-lg-2 col-xl-2"
+                    style="color: white; border-color: white;" type="submit">Pesquisar</button>
+            </form>
+            <div class="col-sm-6 col-md-4 mt-3 col-lg-3 d-flex justify-content-around">
+                <a class="float-right" href="inscricao.html" style="color:white">Entrar</a>
+                <a class="float-right" href="../index.html" style="color:white"><img style="width:40px" src="../Imagens/Logo.png"></a>
+                <a class="mb-2 float-right" href="../index.html"><img style="width:40px" src="../Imagens/usuario.png"></a>
+                <a class="mb-2 float-right"><img style="width:40px" src="../Imagens/Contato.png"></a>
+            </div>
+        </nav>
+    </header>
+
+    <ul class="py-3 mb-5 nav nav-tabs justify-content-around" style="background-color: #37637d;">
+        <li class="d-block nav-item">
+            <a class="nav-link active border-0" href="expositores.html"
+                style="background-color: #37637d; color: white;">Expositores</a>
+        </li>
+        <li class="d-block nav-item">
+            <a class="nav-link active border-0" href="programação.html"
+                style="background-color: #37637d; color: white;">Programação</a>
+        </li>
+        <li class="d-block nav-item">
+            <a class="nav-link active border-0" href="inscricao.html"
+                style="background-color: #37637d; color: white;">Inscrição</a>
+        </li>
+        
+        <div class="col-8 col-sm-9 col-lg-10"></div>
+    </ul>
+
+  <div class="container my-5">
+    <h2 class="mb-4">Programação do Evento</h2>
+
+    <div class="mb-4">
+      <label class="form-label">Progresso do Evento</label>
+      <div class="progress">
+        <div class="progress-bar bg-success" role="progressbar" style="width: 69%;" aria-valuenow="69" aria-valuemin="0" aria-valuemax="100">69%</div>
+      </div>
+    </div>
+
+    <div class="accordion" id="eventoAccordion">
+
+      <!-- Dia 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingDia1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDia1" aria-expanded="true" aria-controls="collapseDia1"  style="background-color: #37637d; color: white;">
+            🗓 Dia 1 – Quarta-feira (01/10) - Tema: O Futuro Começa Agora
+          </button>
+        </h2>
+        <div id="collapseDia1" class="accordion-collapse collapse show" aria-labelledby="headingDia1" data-bs-parent="#eventoAccordion">
+          <div class="accordion-body">
+            <ul class="list-group">
+              <li class="list-group-item">9h – Abertura oficial com corte de fita holográfica</li>
+              <li class="list-group-item">10h – Painel: "Profissões que ainda não existem, mas já fazem falta" <span class="badge bg-primary">Palestra</span></li>
+              <li class="list-group-item">13h – Oficina: Criação de avatares para ambientes de trabalho virtual <span class="badge bg-warning text-dark">Oficina</span></li>
+              <li class="list-group-item">15h – Palestra: "Como a IA está redesenhando o mercado de trabalho?" <span class="badge bg-primary">Palestra</span></li>
+              <li class="list-group-item">17h – Pocket show com banda futurista Bytewave</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dia 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingDia2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDia2" aria-expanded="false" aria-controls="collapseDia2">
+            🗓 Dia 2 – Quinta-feira (02/10) - Tema: Tecnologia com Propósito
+          </button>
+        </h2>
+        <div id="collapseDia2" class="accordion-collapse collapse" aria-labelledby="headingDia2" data-bs-parent="#eventoAccordion">
+          <div class="accordion-body">
+            <ul class="list-group">
+              <li class="list-group-item">10h – Workshop: Impressão 3D para profissões criativas <span class="badge bg-warning text-dark">Oficina</span></li>
+              <li class="list-group-item">11h – Mesa-redonda: "A ética nas profissões do futuro" <span class="badge bg-success">Mesa Redonda</span></li>
+              <li class="list-group-item">14h – Simulação interativa: Um dia como bioengenheiro de plantas</li>
+              <li class="list-group-item">16h – Talk: "Cuidadores de IA: quando os robôs precisam de atenção humana" <span class="badge bg-primary">Palestra</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dia 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingDia3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDia3" aria-expanded="false" aria-controls="collapseDia3" style="background-color: #37637d; color: white;">
+            🗓 Dia 3 – Sexta-feira (03/10) - Tema: Educação que Transforma
+          </button>
+        </h2>
+        <div id="collapseDia3" class="accordion-collapse collapse" aria-labelledby="headingDia3" data-bs-parent="#eventoAccordion">
+          <div class="accordion-body">
+            <ul class="list-group">
+              <li class="list-group-item">9h30 – Painel com educadores: "Ensinar para profissões que ainda não existem" <span class="badge bg-primary">Palestra</span></li>
+              <li class="list-group-item">11h – Oficina: Criando realidades aumentadas para sala de aula <span class="badge bg-warning text-dark">Oficina</span></li>
+              <li class="list-group-item">14h – Apresentação de startups educacionais</li>
+              <li class="list-group-item">16h – Encontro com influenciadores tech e criadores de conteúdo educacional</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dia 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingDia4">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDia4" aria-expanded="false" aria-controls="collapseDia4">
+            🗓 Dia 4 – Sábado (04/10) - Tema: Futuro com Identidade e Cultura
+          </button>
+        </h2>
+        <div id="collapseDia4" class="accordion-collapse collapse" aria-labelledby="headingDia4" data-bs-parent="#eventoAccordion">
+          <div class="accordion-body">
+            <ul class="list-group">
+              <li class="list-group-item">10h – Feira de profissões criativas e digitais</li>
+              <li class="list-group-item">12h – Debate: "Trabalhar com propósito em um mundo automatizado" <span class="badge bg-success">Mesa Redonda</span></li>
+              <li class="list-group-item">15h – Encontro cultural: Realidade virtual e arte indígena</li>
+              <li class="list-group-item">17h – Encerramento com apresentação coletiva de experiências do evento</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dia 5 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingDia5">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDia5" aria-expanded="false" aria-controls="collapseDia5" style="background-color: #37637d; color: white;">
+            🗓 Dia 5 – Domingo (05/10) - Tema: Grandes Mentes, Grandes Mudanças
+          </button>
+        </h2>
+        <div id="collapseDia5" class="accordion-collapse collapse" aria-labelledby="headingDia5" data-bs-parent="#eventoAccordion">
+          <div class="accordion-body">
+            <ul class="list-group">
+              <li class="list-group-item">10h – Exposição interativa: Robôs e assistentes pessoais do futuro</li>
+              <li class="list-group-item">14h – Palestra com Elon Musk: "O trabalho humano no universo multiplanetário" <span class="badge bg-primary">Palestra</span></li>
+              <li class="list-group-item">17h – Mesa-redonda: Emojis 5D – O futuro das emoções digitais <span class="badge bg-success">Mesa Redonda</span></li>
+              <li class="list-group-item">18h – Mega show ao vivo: 🎤 Barões da Pisadinha + 🌟 Lady Gaga feat. Loro José</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
+        integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
+        integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+        crossorigin="anonymous"></script>
+  
+</body>
+</html>

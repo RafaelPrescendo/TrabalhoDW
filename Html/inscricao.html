@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulário de Inscrição</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: url('../Imagens/img.jpg') no-repeat center center fixed;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .form-box {
+      background-color: rgba(25, 50, 70, 0.9);
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      padding: 30px;
+      max-width: 600px;
+      width: 100%;
+      color: white;     
+    }
+
+    .form-box h2,
+    .form-box label,
+    .form-box .form-check-label,
+    .form-box .modal-title,
+    .form-box ul li {
+      color: white;
+    }
+
+    .tipo-ingresso {
+      text-align: center;
+    }
+
+    .alert-custom {
+      background-color: #577486;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    .footer-custom {
+      background-color: #1c2c3a; 
+      padding: 10px 20px;
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      margin-top: 20px; 
+    }
+
+    .logo-footer {
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @media (min-width: 768px) {
+      .logo-footer {
+        position: absolute;
+        left: 20px;
+        bottom: 10px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .logo-footer {
+        margin: 0 auto;
+        display: block;
+      }
+      .footer-custom {
+        text-align: center;
+        position: relative;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-box">
+    <h2 class="text-center mb-4">Inscrição - Profissões do Futuro</h2>
+
+    <div class="alert alert-custom" role="alert">
+      Lugares limitados!
+    </div>
+
+    <form>
+      <div class="mb-3">
+        <label for="nome" class="form-label">Nome completo</label>
+        <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">E-mail</label>
+        <input type="email" class="form-control" id="email" placeholder="Digite seu e-mail" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="area" class="form-label">Área de interesse</label>
+        <select class="form-select" id="area" required>
+          <option value="">Selecione uma opção</option>
+          <option value="tecnologia">Tecnologia</option>
+          <option value="educacao">Educação</option>
+          <option value="saude">Saúde</option>
+          <option value="ia">Medo de IA</option>
+        </select>
+      </div>
+
+      <div class="mb-3 tipo-ingresso">
+        <label class="form-label d-block mb-2"><strong>Tipo de ingresso</strong></label>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="ingresso" id="estudante" value="Estudante" required>
+          <label class="form-check-label" for="estudante">Estudante</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="ingresso" id="profissional" value="Profissional">
+          <label class="form-check-label" for="profissional">Profissional</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="ingresso" id="vip" value="VIP">
+          <label class="form-check-label" for="vip">VIP</label>
+        </div>
+      </div>
+
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" id="termos" required>
+        <label class="form-check-label" for="termos">
+          Li e concordo com as regras do evento.
+        </label>
+      </div>
+
+      <div class="d-grid gap-2">
+        <button type="submit" class="btn btn-primary">Enviar inscrição</button>
+        <button type="button" class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#regrasModal">
+          Ver regras do evento
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <div class="modal fade" id="regrasModal" tabindex="-1" aria-labelledby="regrasModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+        <div class="modal-header">
+          <h5 class="modal-title" id="regrasModalLabel">Regras do Evento</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <ul>
+            <li>Respeite a todos.</li>
+            <li>Sem comportamento inadequado.</li>
+            <li>Mantenha o foco no aprendizado.</li>
+            <li>Evite piadas sobre IA e namoradas.</li>
+            <li>Participe ativamente e compartilhe ideias.</li>
+            <li>Loro José não gosta de piadas de mau gosto.</li>
+            <li>Armas não são permitidas.</li>
+            <li>Foque no futuro, não no passado.</li>
+            <li>Não é competição, é colaboração.</li>
+            <li>Mantenha o ambiente leve e positivo.</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-light" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-custom" >
+    <a href="../index.html"><img src="../Imagens/LogoAzul.png" alt="Logo do evento" class="logo-footer"></a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

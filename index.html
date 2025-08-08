@@ -1,0 +1,169 @@
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <link rel="stylesheet" href="Css/style.css">
+
+    <title>Página Inicial</title>
+    
+</head>
+<style>
+        .footer-custom {
+      background-color: #1c2c3a;
+      padding: 10px 20px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      z-index: 10;
+    }
+
+    .logo-footer {
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @media (min-width: 768px) {
+      .logo-footer {
+        position: absolute;
+        left: 20px;
+        bottom: 10px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .logo-footer {
+        margin: 0 auto;
+        display: block;
+      }
+      .footer-custom {
+        text-align: center;
+      }
+    }
+</style>
+
+<body>
+    <header style="background-color: #37637d;" class="container-fluid">
+        <nav class="row navbar" style="background-color: #37637d;">
+            <form class="form-inline col-sm-6 col-md-8 col-lg-9">
+                <input class="form-control mr-sm-2 col-8 mr-1 col-sm-6 col-md-6 col-lg-4 col-xl-4" type="search"
+                    placeholder="Pesquisar" aria-label="Pesquisar">
+                <button class="btn btn-outline-danger my-2 my-sm-0 col-3 col-sm-5 col-md-3 col-lg-2 col-xl-2"
+                    style="color: white; border-color: white;" type="submit">Pesquisar</button>
+            </form>
+            <div class="col-sm-6 col-md-4 mt-3 col-lg-3 d-flex justify-content-around">
+                <a class="float-right" href="cadastro.html" style="color:white">Entrar</a>
+                <a class="float-right" href="index.html" style="color:white"><img style="width:40px" src="Imagens/Logo.png"></a>
+                <a class="mb-2 float-right" href="index.html"><img style="width:40px" src="Imagens/usuario.png"></a>
+                <a class="mb-2 float-right"><img style="width:40px" src="Imagens/Contato.png"></a>
+            </div>
+        </nav>
+    </header>
+
+    <div id="carouselExampleIndicators" class="carousel slide d-none d-lg-block" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img style="height: 100%;" class="d-block w-100" src="Imagens/BannerLema.png" alt="Primeiro Slide">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5></h5>
+                        <p></p>
+                      </div>
+            </div>
+            <div class="carousel-item">
+                <img style="height: 100%;" class="d-block w-100" src="Imagens/Feira1.png"
+                    alt="Segundo Slide">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Você está pronto para descobrir as carreiras que vão mudar o mundo?</h5>
+                        <p>Venha explorar, experimentar e se preparar para as profissões que ainda nem existem</p>
+                      </div>
+            </div>
+            <div class="carousel-item">
+                <img style="height: 100%;" class="d-block w-100" src="Imagens/Feira2.png"
+                    alt="Terceiro Slide">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Conheça a nossa feira!</h5>
+                        <p>Na Futuro em Ponto, o futuro do trabalho é agora — e começa com você</p>
+                      </div>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Anterior</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Próximo</span>
+        </a>
+    </div>
+
+    <ul class="py-3 mb-5 nav nav-tabs justify-content-around" style="background-color: #37637d;">
+        <li class="d-block nav-item">
+            <a class="nav-link active border-0" href="Html/expositores.html"
+                style="background-color: #37637d; color: white;">Expositores</a>
+        </li>
+        <li class="d-block nav-item">
+            <a class="nav-link active border-0" href="Html/programação.html"
+                style="background-color: #37637d; color: white;">Programação</a>
+        </li>
+        <li class="d-block nav-item">
+            <a class="nav-link active border-0" href="Html/inscricao.html"
+                style="background-color: #37637d; color: white;">Inscrição</a>
+        </li>
+        
+        <div class="col-8 col-sm-9 col-lg-10"></div>
+    </ul>
+
+    <div class="row justify-content-around" style="margin-bottom: 5%; margin-right: 0px;margin-left: 0px;">
+        <div class="card" style="width: 18rem; margin: 15px 0px 15px 0px ; background-color: #84afc9;">
+        <div class="card-body">
+          <h5 class="card-title">Sobre o Evento</h5>
+          <p class="card-text" style="text-align: justify; text-indent: 40px;">O Futuro em Ponto é uma experiência viva e contínua sobre o que está por vir no mundo do trabalho, da tecnologia e da inovação. Não é apenas uma feira: é um hub de transformação que se estende por três anos, unindo conhecimento, criatividade e futuro em um só lugar. Com ambientes interativos, espaços imersivos, oficinas permanentes e um calendário de palestras e eventos temáticos, o Futuro em Ponto se adapta às mudanças do mundo em tempo real, acompanhando novas descobertas, profissões emergentes e tendências globais.</p>
+
+        </div>
+        <a href="Html/expositores.html" class="card-link" style="text-decoration: none; color: black; padding-left: 200px; padding-bottom: 5px;">Expositores</a>
+      </div>
+      <div class="card" style="width: 18rem; margin: 15px 0px 15px 0px ; background-color: #84afc9;">
+        <div class="card-body">
+            <h5 class="card-title">Para quem é o evento</h5>
+            <p class="card-text" style="text-align: justify; text-indent: 40px;">Este projeto é feito para quem tem sede de futuro. Jovens em formação, estudantes de todas as idades, educadores, famílias, profissionais em transição de carreira, curiosos por tecnologia e inovação — todos são bem-vindos. Quem visita o Futuro em Ponto encontra um espaço para imaginar, testar, aprender e construir possibilidades concretas de atuação no mundo que está nascendo agora.</p>
+        </div>
+        <a href="Html/inscricao.html" class="card-link " style="text-decoration: none; color: black; padding-left: 200px; padding-bottom: 5px;">Inscrição</a>
+      </div>
+      <div class="card" style="width: 18rem; margin: 15px 0px 15px 0px ; background-color: #84afc9;">
+        <div class="card-body">
+            <h5 class="card-title">Local e Período</h5>
+            <p class="card-text" style="text-align: justify; text-indent: 40px;">📅 Duração: de 01 a 05 de outubro de 2025.</p>
+            <p class="card-text" style="text-align: justify; text-indent: 40px;">📍 Local: Arena Cultural Niterói – a apenas 50 km de Protásio, com infraestrutura completa, acesso facilitado e espaços projetados para receber experiências tecnológicas e educativas de longo prazo.</p>
+            <p class="card-text" style="text-align: justify; text-indent: 40px;">🕘 Funcionamento: de quarta a domingo, das 9h às 18h.</p>  
+                
+           
+        </div>
+        <a href="Html/programação.html" class="card-link" style="text-decoration: none; color: black; padding-left: 175px; padding-bottom: 5px;">Programação</a>
+      </div>
+    </div>
+    
+    <footer class="footer-custom mt-5 position-relative">
+        <a href="index.html"><img src="Imagens/LogoAzul.png" alt="Logo do evento" class="logo-footer"></a>
+      </footer>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
+        integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
+        integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
